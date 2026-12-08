@@ -1,293 +1,444 @@
 <!doctype html>
-<html lang="uk">
+<html lang="ru">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LEONIDA RP — GTA 6 RP сервер (ГТА 6 РП) на русском | Leonida Roleplay</title>
+  <meta name="description" content="LEONIDA RP — русскоязычный GTA 6 RP сервер в штате Леонида и Вайс-Сити. Ролевая игра ГТА 6 РП: работа, бизнес, полиция, банды и своя история. Подписывайся на Telegram и узнай о запуске первым.">
+  <meta name="keywords" content="GTA 6 RP, ГТА 6 РП, GTA 6 RP сервер, GTA VI Roleplay, LEONIDA RP, Леонида РП, сервер GTA 6, ГТА 6 ролевой сервер, Vice City RP, Вайс-Сити РП, GTA 6 мультиплеер, GTA 6 RP на русском">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <meta name="theme-color" content="#090b12">
-  <meta name="description" content="LEONIDA RP — український GTA 6 Roleplay сервер у світі Leonida. Стеж за новинами проєкту, підготовкою до запуску та майбутнім розвитком рольового світу GTA VI.">
-  <meta name="keywords" content="LEONIDA RP, Leonida RP, GTA 6 RP Україна, GTA VI Roleplay, GTA 6 Roleplay сервер, український GTA 6 сервер, GTA 6 multiplayer">
-  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="author" content="LEONIDA RP">
   <link rel="canonical" href="https://leonida-rp.online/">
+  <link rel="icon" href="/favicon.ico">
+
+  <!-- Open Graph / соцсети и Telegram -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="LEONIDA RP">
-  <meta property="og:title" content="LEONIDA RP — GTA 6 Roleplay | Український сервер GTA VI">
-  <meta property="og:description" content="LEONIDA RP — український GTA 6 Roleplay сервер у світі Leonida. Стеж за новинами проєкту, підготовкою до запуску та майбутнім розвитком рольового світу GTA VI.">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="LEONIDA RP — GTA 6 RP сервер на русском">
+  <meta property="og:description" content="Новая жизнь в штате Леонида. Ролевой сервер GTA 6: работа, бизнес, фракции и твоя история. Следи за запуском в Telegram.">
   <meta property="og:url" content="https://leonida-rp.online/">
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="LEONIDA RP — GTA 6 Roleplay | Український сервер GTA VI">
-  <meta name="twitter:description" content="LEONIDA RP — український GTA 6 Roleplay сервер у світі Leonida. Стеж за новинами проєкту, підготовкою до запуску та майбутнім розвитком рольового світу GTA VI.">
-  <title>LEONIDA RP — GTA 6 Roleplay | Український сервер GTA VI</title>
+  <meta property="og:image" content="https://leonida-rp.online/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="LEONIDA RP — GTA 6 Roleplay сервер">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="LEONIDA RP — GTA 6 RP сервер на русском">
+  <meta name="twitter:description" content="Новая жизнь в штате Леонида. Ролевой сервер GTA 6. Следи за запуском в Telegram.">
+  <meta name="twitter:image" content="https://leonida-rp.online/og-image.jpg">
+
+  <!-- Сюда вставить коды подтверждения из Google Search Console и Яндекс Вебмастера -->
+  <!-- <meta name="google-site-verification" content="ВАШ_КОД"> -->
+  <!-- <meta name="yandex-verification" content="ВАШ_КОД"> -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;900&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "WebSite",
-    "name": "LEONIDA RP",
-    "url": "https://leonida-rp.online/",
-    "description": "LEONIDA RP — український GTA 6 Roleplay сервер у світі Leonida. Стеж за новинами проєкту, підготовкою до запуску та майбутнім розвитком рольового світу GTA VI.",
-    "inLanguage": "uk-UA"
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://leonida-rp.online/#website",
+        "name": "LEONIDA RP",
+        "alternateName": ["Leonida RP", "Леонида РП", "LEONIDA Role Play"],
+        "url": "https://leonida-rp.online/",
+        "inLanguage": "ru-RU",
+        "description": "Русскоязычный GTA 6 RP сервер LEONIDA RP в штате Леонида.",
+        "publisher": {"@id": "https://leonida-rp.online/#org"}
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://leonida-rp.online/#org",
+        "name": "LEONIDA RP",
+        "url": "https://leonida-rp.online/",
+        "logo": "https://leonida-rp.online/og-image.jpg",
+        "sameAs": ["https://t.me/leonida_role_play"]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {"@type": "Question", "name": "Когда запустится GTA 6 RP сервер LEONIDA RP?",
+           "acceptedAnswer": {"@type": "Answer", "text": "GTA 6 вышла 19 ноября 2026 года на PS5 и Xbox Series X|S. Запуск LEONIDA RP состоится, как только для GTA VI появится техническая возможность создавать RP-серверы. Дату объявим в Telegram-канале t.me/leonida_role_play."}},
+          {"@type": "Question", "name": "LEONIDA RP — официальный сервер Rockstar?",
+           "acceptedAnswer": {"@type": "Answer", "text": "Нет. LEONIDA RP — независимый фанатский проект, не связанный с Rockstar Games и Take-Two Interactive."}},
+          {"@type": "Question", "name": "На каком языке будет сервер?",
+           "acceptedAnswer": {"@type": "Answer", "text": "Сервер ориентирован на русскоязычное сообщество: интерфейс, правила, поддержка и общение — на русском языке."}},
+          {"@type": "Question", "name": "Как попасть на сервер одним из первых?",
+           "acceptedAnswer": {"@type": "Answer", "text": "Подпишитесь на Telegram-канал t.me/leonida_role_play — там будут анонсы, набор на закрытое тестирование и новости разработки."}},
+          {"@type": "Question", "name": "Можно ли присоединиться к команде проекта?",
+           "acceptedAnswer": {"@type": "Answer", "text": "Да. Напишите в Telegram, кратко расскажите о себе и о том, чем хотите помочь: администрирование, разработка, лор, модерация или контент."}}
+        ]
+      }
+    ]
   }
   </script>
 
   <style>
     :root{
-      --bg:#090b12;--panel:#111522;--text:#f7f4ef;--muted:#b8b5bd;
-      --pink:#ff4f91;--orange:#ff9b52;--cyan:#70d7e8;--line:rgba(255,255,255,.14);
-      --max:1200px;
+      --bg:#090b12;--bg2:#0e111b;--panel:#121624;--text:#f7f4ef;--muted:#b9b5c0;
+      --pink:#ff4f91;--peach:#ff9b6a;--sun:#ffc77e;--tg:#229ed9;--line:rgba(255,255,255,.12);
+      --max:1200px;--display:"Unbounded","Arial Black",Arial,sans-serif;--body:"Manrope",Arial,Helvetica,sans-serif;
     }
     *{box-sizing:border-box}
     html{scroll-behavior:smooth}
-    body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,Helvetica,sans-serif;line-height:1.55}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:var(--body);line-height:1.6;-webkit-font-smoothing:antialiased}
     a{color:inherit;text-decoration:none}
-    button{font:inherit}
+    img{max-width:100%;display:block}
     .container{width:min(var(--max),calc(100% - 48px));margin-inline:auto}
-    .topbar{position:absolute;z-index:10;top:0;left:0;width:100%;border-bottom:1px solid rgba(255,255,255,.18);background:linear-gradient(180deg,rgba(5,7,13,.7),transparent)}
-    .nav{min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:24px}
-    .brand{font-weight:900;letter-spacing:.16em;font-size:19px;text-transform:uppercase}
-    .brand span{color:var(--pink)}
-    .nav-links{display:flex;align-items:center;gap:30px;color:#eee;font-size:12px;font-weight:800;letter-spacing:.15em;text-transform:uppercase}
-    .nav-links a{opacity:.82;transition:.2s}
+    .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+    /* ---------- Шапка ---------- */
+    .topbar{position:fixed;inset:0 0 auto;z-index:50;transition:background .3s,border-color .3s,backdrop-filter .3s;border-bottom:1px solid transparent}
+    .topbar.scrolled{background:rgba(9,11,18,.82);backdrop-filter:blur(14px);border-color:var(--line)}
+    .nav{height:78px;display:flex;align-items:center;gap:28px}
+    .brand{display:inline-flex;align-items:center;gap:12px;font-family:var(--display);font-weight:900;font-size:18px;letter-spacing:.12em}
+    .brand b{color:var(--pink);font-weight:900}
+    .brand small{font-family:var(--body);font-size:9px;font-weight:800;letter-spacing:.2em;border:1px solid rgba(255,255,255,.6);padding:6px 8px}
+    .nav-links{display:flex;gap:28px;margin-left:auto;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+    .nav-links a{opacity:.78;transition:opacity .2s,color .2s}
     .nav-links a:hover{opacity:1;color:var(--pink)}
-    .nav-cta,.primary-btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px;border:0;border-radius:3px;background:linear-gradient(110deg,var(--pink),#ff8d65);color:#160d16;font-size:11px;font-weight:900;letter-spacing:.12em;text-transform:uppercase;cursor:pointer;transition:transform .2s,filter .2s}
-    .nav-cta:hover,.primary-btn:hover{transform:translateY(-2px);filter:brightness(1.08)}
-    .menu-toggle{display:none;background:none;border:1px solid var(--line);color:white;padding:9px 12px;border-radius:3px}
-    .hero{min-height:100svh;position:relative;overflow:hidden;display:flex;align-items:center;padding:130px 0 100px;background:#080a10}
-    .hero-video{position:absolute;inset:0;z-index:0;overflow:hidden;background:#080a10}
-    .hero-video iframe{position:absolute;top:50%;left:50%;width: max(100vw,177.78vh);height:max(56.25vw,100vh);transform:translate(-50%,-50%);border:0;pointer-events:none}
-    .hero:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(5,7,13,.78),rgba(5,7,13,.24) 75%),linear-gradient(0deg,var(--bg),transparent 34%)}
-    .hero:after{content:"";position:absolute;inset:0;z-index:1;background:rgba(5,7,13,.08);pointer-events:none}
-    .hero-sound{position:absolute;z-index:3;right:max(24px,calc((100vw - var(--max))/2));bottom:34px;border:1px solid rgba(255,255,255,.55);background:rgba(5,7,13,.55);color:#fff;padding:11px 15px;border-radius:3px;font-size:10px;font-weight:900;letter-spacing:.12em;text-transform:uppercase;cursor:pointer;backdrop-filter:blur(8px)}
-    .hero-content{position:relative;z-index:2;max-width:690px}
-    .eyebrow{display:flex;align-items:center;gap:12px;color:#ffe1d6;font-size:11px;font-weight:800;letter-spacing:.28em;text-transform:uppercase}
-    .eyebrow:before{content:"";width:38px;height:2px;background:var(--pink)}
-    .hero h1{font-size:clamp(66px,11vw,142px);line-height:.78;letter-spacing:-.075em;margin:28px 0 24px;text-transform:uppercase;text-shadow:0 8px 35px rgba(0,0,0,.25)}
-    .hero h1 span{display:block;color:#ffd3c2;font-size:.42em;letter-spacing:.16em;line-height:1.3;margin-left:8px}
-    .hero-copy{max-width:480px;color:#f5e8e4;font-size:16px;margin:0 0 30px}
-    .hero-actions{display:flex;flex-wrap:wrap;gap:13px}
-    .ghost-btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px;border:1px solid rgba(255,255,255,.55);border-radius:3px;color:#fff;font-size:11px;font-weight:900;letter-spacing:.12em;text-transform:uppercase;background:rgba(10,12,20,.16);cursor:pointer}
-    .hero-note{margin-top:50px;color:rgba(255,255,255,.7);font-size:10px;letter-spacing:.16em;text-transform:uppercase}
-    .section{padding:105px 0}
-    .section-kicker{color:var(--pink);font-size:10px;font-weight:900;letter-spacing:.24em;text-transform:uppercase}
-    .section-title{font-size:clamp(34px,5vw,62px);line-height:.98;letter-spacing:-.05em;text-transform:uppercase;margin:12px 0 18px}
-    .section-intro{max-width:620px;color:var(--muted);margin:0}
-    .video-section{background:linear-gradient(180deg,#090b12,#151322);padding:92px 0}
-    .video-frame{margin-top:34px;position:relative;aspect-ratio:16/9;width:100%;overflow:hidden;border:1px solid rgba(255,255,255,.18);border-radius:6px;background:#05060a;box-shadow:0 24px 80px rgba(0,0,0,.4)}
-    .video-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-    .video-caption{display:flex;justify-content:space-between;gap:18px;align-items:center;margin-top:16px;color:var(--muted);font-size:12px}
-    .video-caption a{color:#ffd0c6;text-decoration:underline;text-underline-offset:4px}
-    .updates{background:linear-gradient(180deg,#090b12,#101421)}
-    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:42px}
-    .card{position:relative;min-height:300px;overflow:hidden;background:#171b29;border:1px solid var(--line);border-radius:5px;display:flex;flex-direction:column;justify-content:flex-end;padding:25px;isolation:isolate}
-    .card:before{content:"";position:absolute;inset:0;z-index:-2;transition:transform .45s}
-    .card:hover:before{transform:scale(1.06)}
-    .card:nth-child(1):before{background:radial-gradient(circle at 75% 20%,#ffb47e,transparent 28%),linear-gradient(140deg,#5b2e4a,#e66d78 58%,#222b44)}
-    .card:nth-child(2):before{background:radial-gradient(circle at 70% 22%,#ffc66c,transparent 25%),linear-gradient(145deg,#172c43,#287b88 60%,#e18c68)}
-    .card:nth-child(3):before{background:radial-gradient(circle at 70% 25%,#ff9a83,transparent 25%),linear-gradient(145deg,#31213c,#a54f67 58%,#f0a16b)}
-    .card:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(5,7,13,.94),transparent 78%)}
-    .card-tag{font-size:9px;font-weight:900;letter-spacing:.2em;color:#ffd1c7;text-transform:uppercase}
-    .card h3{font-size:25px;line-height:1.05;text-transform:uppercase;margin:9px 0}
-    .card p{color:#d6d0d4;font-size:13px;margin:0;max-width:300px}
-    .world{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
-    .world-art{min-height:450px;position:relative;overflow:hidden;border-radius:5px;background:radial-gradient(circle at 70% 30%,#ffb27d,transparent 28%),linear-gradient(145deg,#243c52,#b45d69 60%,#f4a46d)}
-    .world-art:before{content:"";position:absolute;left:7%;bottom:8%;font-size:clamp(44px,8vw,100px);font-weight:900;letter-spacing:-.08em;color:rgba(255,255,255,.8)}
-    .world-art:after{content:"";position:absolute;right:10%;bottom:0;width:34%;height:65%;background:linear-gradient(90deg,#101522,#283144);clip-path:polygon(30% 0,48% 0,48% 20%,70% 20%,70% 38%,100% 38%,100% 100%,0 100%,0 35%,30% 35%)}
-    .feature-list{display:grid;gap:18px;margin-top:32px}
-    .feature{display:grid;grid-template-columns:42px 1fr;gap:15px;align-items:start}
-    .feature-num{width:36px;height:36px;border:1px solid rgba(255,79,145,.7);color:var(--pink);display:grid;place-items:center;font-size:12px;font-weight:900}
-    .feature h3{font-size:14px;text-transform:uppercase;letter-spacing:.08em;margin:0 0 5px}
-    .feature p{font-size:13px;color:var(--muted);margin:0}
-    .gallery{background:#0e111b}
-    .gallery-grid{display:grid;grid-template-columns:1.2fr .8fr .8fr;grid-template-rows:190px 190px;gap:14px;margin-top:38px}
-    .gallery-tile{border-radius:4px;overflow:hidden;position:relative;background:linear-gradient(135deg,#4c3650,#e57c7a 55%,#f6b47b)}
-    .gallery-tile:nth-child(2){background:linear-gradient(145deg,#1d5261,#ed9a70)}
-    .gallery-tile:nth-child(3){background:linear-gradient(145deg,#332a46,#e15e7c)}
-    .gallery-tile:nth-child(4){background:linear-gradient(145deg,#1b3146,#d68a6e)}
-    .gallery-tile:nth-child(5){background:linear-gradient(145deg,#493044,#f4b17c)}
-    .gallery-tile:first-child{grid-row:span 2}
-    .gallery-tile:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(5,7,13,.45),transparent)}
-    .gallery-tile span{position:absolute;z-index:1;left:18px;bottom:15px;font-size:10px;font-weight:900;letter-spacing:.18em;text-transform:uppercase}
-    .cta-band{padding:75px 0;background:linear-gradient(100deg,#492b48,#c85e78 55%,#e99b6d);text-align:center}
-    .cta-band h2{font-size:clamp(34px,6vw,68px);line-height:.95;text-transform:uppercase;letter-spacing:-.06em;margin:0 0 15px}
-    .cta-band p{color:#fff0e9;margin:0 auto 25px;max-width:520px;font-size:14px}
-    .cta-band .primary-btn{background:#fff;color:#21131d}
-    footer{padding:35px 0;background:#070910;color:#85838d}
-    .footer-row{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
-    .footer-brand{color:#fff;font-weight:900;letter-spacing:.15em}
-    .footer-small{font-size:10px;letter-spacing:.08em}
-    .modal{position:fixed;inset:0;z-index:30;background:rgba(0,0,0,.82);display:none;place-items:center;padding:24px}
-    .modal.open{display:grid}
-    .modal-box{width:min(760px,100%);background:#111522;border:1px solid var(--line);padding:24px;position:relative;border-radius:5px}
-    .modal-close{position:absolute;right:14px;top:12px;background:none;border:0;color:white;font-size:28px;cursor:pointer}
-    .video-placeholder{aspect-ratio:16/9;display:grid;place-items:center;text-align:center;background:radial-gradient(circle at center,#70405b,#151b2c 70%);color:#fff;padding:20px}
-    .video-placeholder strong{display:block;font-size:clamp(25px,5vw,48px);letter-spacing:-.04em}
-    .video-placeholder span{color:#ddd;font-size:12px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 24px;border-radius:999px;font-family:var(--body);font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;transition:transform .2s,filter .2s,background .2s;cursor:pointer;border:0}
+    .btn:hover{transform:translateY(-2px);filter:brightness(1.08)}
+    .btn-tg{background:var(--tg);color:#fff;box-shadow:0 10px 30px rgba(34,158,217,.35)}
+    .btn-grad{background:linear-gradient(110deg,var(--pink),var(--peach));color:#1a0d16;box-shadow:0 10px 30px rgba(255,79,145,.3)}
+    .btn-ghost{border:1px solid rgba(255,255,255,.45);color:#fff;background:rgba(255,255,255,.04)}
+    .btn svg{width:18px;height:18px;flex:none}
+    .nav .btn{min-height:42px;padding:0 18px;font-size:11px}
+    .menu-toggle{display:none;margin-left:auto;background:none;border:1px solid var(--line);color:#fff;width:44px;height:44px;border-radius:10px;font-size:20px;cursor:pointer}
+
+    /* ---------- Hero ---------- */
+    .hero{position:relative;min-height:100svh;display:flex;align-items:center;overflow:hidden;padding:120px 0 90px}
+    .hero-video{position:absolute;inset:0;z-index:0;background:radial-gradient(circle at 75% 30%,#c85e78 0,#492b48 35%,#090b12 75%)}
+    .hero-video iframe{position:absolute;top:50%;left:50%;width:max(100vw,177.78vh);height:max(56.25vw,100vh);transform:translate(-50%,-50%);border:0;pointer-events:none}
+    .hero-shade{position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,rgba(6,7,12,.9) 0%,rgba(6,7,12,.55) 50%,rgba(6,7,12,.2) 100%),linear-gradient(0deg,var(--bg) 0%,transparent 40%)}
+    .hero-content{position:relative;z-index:2;max-width:760px}
+    .status{display:inline-flex;align-items:center;gap:10px;padding:8px 16px 8px 12px;border-radius:999px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(8px);font-size:12px;font-weight:700;color:#ffe6dc}
+    .status i{width:8px;height:8px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 0 rgba(74,222,128,.7);animation:pulse 2s infinite}
+    @keyframes pulse{70%{box-shadow:0 0 0 10px rgba(74,222,128,0)}100%{box-shadow:0 0 0 0 rgba(74,222,128,0)}}
+    .eyebrow{display:flex;align-items:center;gap:14px;margin:28px 0 0;color:#ffd9cc;font-size:12px;font-weight:800;letter-spacing:.3em;text-transform:uppercase}
+    .eyebrow:before{content:"";width:40px;height:2px;background:var(--pink)}
+    .hero h1{margin:18px 0 0;font-family:var(--display);font-weight:900;font-size:clamp(58px,11vw,150px);line-height:.88;letter-spacing:-.04em;text-transform:uppercase}
+    .hero h1 .rp{display:block;font-size:.5em;letter-spacing:.2em;background:linear-gradient(90deg,#ffb4a2,var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent;margin-top:10px}
+    .hero h1 .sub{display:block;font-family:var(--body);font-size:clamp(14px,1.6vw,18px);letter-spacing:.24em;font-weight:800;color:#ffd4c8;margin-top:22px}
+    .hero-copy{max-width:540px;margin:24px 0 34px;font-size:clamp(15px,1.5vw,18px);color:#efe4e1}
+    .hero-actions{display:flex;flex-wrap:wrap;gap:12px}
+    .hero-sound{position:absolute;z-index:3;right:max(24px,calc((100vw - var(--max))/2));bottom:34px;border:1px solid rgba(255,255,255,.45);background:rgba(5,7,13,.55);color:#fff;padding:11px 16px;border-radius:999px;font-size:10px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;cursor:pointer;backdrop-filter:blur(8px)}
+    .scroll-hint{position:absolute;z-index:3;left:50%;bottom:28px;transform:translateX(-50%);width:24px;height:38px;border:2px solid rgba(255,255,255,.4);border-radius:14px}
+    .scroll-hint:after{content:"";position:absolute;left:50%;top:7px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:#fff;animation:wheel 1.8s infinite}
+    @keyframes wheel{to{transform:translateY(12px);opacity:0}}
+
+    /* ---------- Ticker ---------- */
+    .ticker{border-block:1px solid var(--line);background:#0b0d16;overflow:hidden;white-space:nowrap}
+    .ticker-track{display:inline-flex;gap:48px;padding:18px 0;animation:ticker 38s linear infinite;font-family:var(--display);font-size:14px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#d9d4dc}
+    .ticker-track span:nth-child(even){color:var(--pink)}
+    @keyframes ticker{to{transform:translateX(-50%)}}
+
+    /* ---------- Секции ---------- */
+    .section{padding:110px 0}
+    .kicker{color:var(--pink);font-size:11px;font-weight:800;letter-spacing:.26em;text-transform:uppercase}
+    .title{margin:14px 0 18px;font-family:var(--display);font-weight:900;font-size:clamp(30px,4.6vw,56px);line-height:1.04;letter-spacing:-.02em;text-transform:uppercase}
+    .title em{font-style:normal;background:linear-gradient(90deg,var(--peach),var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}
+    .lead{max-width:640px;color:var(--muted);font-size:17px;margin:0}
+
+    .about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:64px;align-items:center}
+    .about-text p{color:var(--muted);font-size:16px}
+    .about-text strong{color:var(--text)}
+    .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+    .stat{padding:28px 24px;border-radius:18px;background:linear-gradient(160deg,rgba(255,255,255,.06),rgba(255,255,255,.015));border:1px solid var(--line)}
+    .stat b{display:block;font-family:var(--display);font-size:clamp(28px,3.4vw,42px);font-weight:900;line-height:1;background:linear-gradient(90deg,var(--sun),var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}
+    .stat span{display:block;margin-top:10px;font-size:13px;color:var(--muted)}
+
+    .features{background:linear-gradient(180deg,var(--bg),#121022 60%,var(--bg))}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:48px}
+    .card{position:relative;padding:30px 26px 28px;border-radius:20px;background:var(--panel);border:1px solid var(--line);overflow:hidden;transition:transform .3s,border-color .3s}
+    .card:hover{transform:translateY(-6px);border-color:rgba(255,79,145,.5)}
+    .card:before{content:"";position:absolute;inset:auto -40% -60% auto;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(255,79,145,.22),transparent 70%);transition:transform .4s}
+    .card:hover:before{transform:scale(1.3)}
+    .card .ico{width:52px;height:52px;display:grid;place-items:center;border-radius:14px;background:linear-gradient(135deg,rgba(255,155,106,.18),rgba(255,79,145,.18));border:1px solid rgba(255,79,145,.35);font-size:24px}
+    .card h3{margin:20px 0 8px;font-family:var(--display);font-size:18px;font-weight:700;text-transform:uppercase;letter-spacing:.02em}
+    .card p{margin:0;color:var(--muted);font-size:14px}
+
+    .world{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+    .world-art{position:relative;min-height:480px;border-radius:24px;overflow:hidden;background:linear-gradient(180deg,#2a2346 0%,#a24f6b 48%,#f0a16b 72%,#14354a 72.2%,#0d2233 100%)}
+    .world-art .sun{position:absolute;left:50%;top:42%;width:200px;height:200px;margin-left:-100px;border-radius:50%;background:linear-gradient(180deg,#ffe0a3,#ff8a6a);box-shadow:0 0 80px rgba(255,180,120,.6);clip-path:inset(0 0 22% 0)}
+    .world-art .sky{position:absolute;inset:auto 0 28% 0;height:42%;background:linear-gradient(0deg,#1a1630 0,transparent 100%)}
+    .world-art .city{position:absolute;left:0;right:0;bottom:28%;height:34%;background:#16142a;clip-path:polygon(0 100%,0 60%,5% 60%,5% 35%,10% 35%,10% 55%,15% 55%,15% 20%,19% 20%,19% 10%,22% 10%,22% 45%,28% 45%,28% 30%,33% 30%,33% 62%,40% 62%,40% 25%,44% 25%,44% 0,47% 0,47% 40%,53% 40%,53% 55%,60% 55%,60% 15%,65% 15%,65% 50%,71% 50%,71% 35%,76% 35%,76% 58%,82% 58%,82% 22%,86% 22%,86% 45%,92% 45%,92% 65%,100% 65%,100% 100%)}
+    .world-art .palm{position:absolute;bottom:20%;width:6px;height:46%;background:#0b0a16;border-radius:4px;transform-origin:bottom}
+    .world-art .palm:before{content:"";position:absolute;top:-30px;left:-60px;width:126px;height:60px;background:#0b0a16;clip-path:polygon(50% 50%,0 70%,10% 40%,40% 30%,20% 0,55% 25%,80% 0,70% 35%,100% 45%,90% 70%)}
+    .world-art .p1{left:12%;transform:rotate(-6deg)}.world-art .p2{right:14%;height:38%;transform:rotate(8deg)}
+    .world-art .label{position:absolute;left:28px;bottom:24px;font-family:var(--display);font-weight:900;font-size:clamp(28px,4vw,46px);letter-spacing:-.02em;color:rgba(255,255,255,.92);text-transform:uppercase;line-height:1}
+    .world-art .label small{display:block;font-family:var(--body);font-size:11px;letter-spacing:.3em;color:#ffd0c0;margin-bottom:8px}
+    .list{display:grid;gap:22px;margin-top:34px}
+    .item{display:grid;grid-template-columns:48px 1fr;gap:16px}
+    .num{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;border:1px solid rgba(255,79,145,.6);color:var(--pink);font-family:var(--display);font-size:13px;font-weight:700}
+    .item h3{margin:0 0 4px;font-size:15px;font-weight:800;text-transform:uppercase;letter-spacing:.08em}
+    .item p{margin:0;color:var(--muted);font-size:14px}
+
+    .roadmap{background:var(--bg2)}
+    .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:52px;position:relative}
+    .steps:before{content:"";position:absolute;top:22px;left:4%;right:4%;height:2px;background:linear-gradient(90deg,var(--pink),rgba(255,255,255,.12) 30%)}
+    .step{position:relative;padding-top:62px}
+    .step .dot{position:absolute;top:10px;left:0;width:26px;height:26px;border-radius:50%;background:var(--bg2);border:2px solid rgba(255,255,255,.25)}
+    .step.active .dot{border-color:var(--pink);background:var(--pink);box-shadow:0 0 0 6px rgba(255,79,145,.2)}
+    .step small{font-size:11px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+    .step.active small{color:var(--pink)}
+    .step h3{margin:8px 0 8px;font-family:var(--display);font-size:17px;font-weight:700;text-transform:uppercase}
+    .step p{margin:0;color:var(--muted);font-size:14px}
+
+    .faq-wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px;align-items:start}
+    details{border-bottom:1px solid var(--line);padding:22px 0}
+    details:first-child{border-top:1px solid var(--line)}
+    summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;font-size:17px;font-weight:800}
+    summary::-webkit-details-marker{display:none}
+    summary:after{content:"+";flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--line);color:var(--pink);font-size:18px;transition:transform .25s}
+    details[open] summary:after{transform:rotate(45deg)}
+    details p{margin:14px 0 0;color:var(--muted);font-size:15px;max-width:620px}
+    details a{color:#ff86b2;text-decoration:underline;text-underline-offset:3px}
+
+    .cta{position:relative;overflow:hidden;padding:100px 0;text-align:center;background:linear-gradient(110deg,#3e2440,#c85e78 55%,#eca06f)}
+    .cta:before{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(255,220,160,.45),transparent 70%)}
+    .cta .title{margin:0 auto 16px;max-width:820px}
+    .cta p{max-width:540px;margin:0 auto 32px;color:#fff1ea;font-size:17px}
+    .cta .btn-tg{background:#fff;color:#14202b;box-shadow:0 14px 40px rgba(0,0,0,.25)}
+    .cta .btn-tg svg{color:var(--tg)}
+    .cta-handle{display:block;margin-top:16px;font-weight:800;letter-spacing:.06em;color:#fff}
+
+    footer{padding:44px 0;background:#06070d;color:#85838f;font-size:13px}
+    .footer-row{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+    .footer-row nav{display:flex;gap:22px;flex-wrap:wrap}
+    .footer-row nav a:hover{color:#fff}
+    .disclaimer{margin:26px 0 0;font-size:12px;line-height:1.6;max-width:880px}
+
+    .reveal{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}
+    .reveal.in{opacity:1;transform:none}
+
+    @media(max-width:960px){
+      .about-grid,.world,.faq-wrap{grid-template-columns:1fr;gap:40px}
+      .cards{grid-template-columns:1fr 1fr}
+      .steps{grid-template-columns:1fr 1fr;row-gap:34px}.steps:before{display:none}
+    }
     @media(max-width:800px){
-      .nav{min-height:70px}.nav-links{display:none;position:absolute;top:70px;left:24px;right:24px;padding:20px;background:#101421;border:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:18px}
-      .nav-links.show{display:flex}.nav-cta{display:none}.menu-toggle{display:block}
-      .hero{min-height:100svh}
-      .cards{grid-template-columns:1fr}.card{min-height:250px}
-      .world{grid-template-columns:1fr;gap:32px}.world-art{min-height:300px}
-      .gallery-grid{grid-template-columns:1fr 1fr;grid-template-rows:180px 150px 150px}
-      .gallery-tile:first-child{grid-row:auto;grid-column:span 2}
+      .menu-toggle{display:block}
+      .nav-links{display:none;position:absolute;top:78px;left:16px;right:16px;flex-direction:column;gap:18px;padding:24px;background:#10131f;border:1px solid var(--line);border-radius:16px}
+      .nav-links.show{display:flex}
+      .nav .btn{display:none}
     }
-    @media(max-width:480px){
-      .container{width:min(100% - 32px,var(--max))}
-      .hero{min-height:100svh;padding-top:120px}.hero h1{font-size:68px}.hero-copy{font-size:14px}
-      .section{padding:75px 0}.gallery-grid{gap:9px;grid-template-rows:160px 125px 125px}
-      .footer-row{align-items:flex-start;flex-direction:column}
+    @media(max-width:560px){
+      .container{width:calc(100% - 32px)}
+      .section{padding:76px 0}
+      .cards,.steps{grid-template-columns:1fr}
+      .brand small{display:none}
+      .hero-actions .btn{width:100%}
+      .hero-sound{right:16px;bottom:18px}
+      .scroll-hint{display:none}
+      .world-art{min-height:340px}
     }
-    @media(max-width:480px){.hero-sound{right:16px;bottom:18px}.hero-video iframe{width:max(100vw,177.78vh);height:max(56.25vw,100vh)}}
-    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
-  
-    html,body{height:100%;overflow:hidden}
-    .topbar{height:104px}
-    .sale-tag{margin-left:auto;background:linear-gradient(100deg,#ff4e91,#ff8768);color:#090b12;padding:18px 28px;font-size:12px;font-weight:950;letter-spacing:.14em}
-    .hero{height:calc(100svh - 104px);min-height:560px;padding:0;display:flex;align-items:center}
-    .hero-content{max-width:900px;padding-top:0}
-    .sale-content .eyebrow{margin-bottom:28px}
-    .sale-title{font-size:clamp(64px,10vw,150px);line-height:.86;letter-spacing:-.065em;font-weight:1000;margin:0;text-transform:uppercase;text-shadow:0 8px 38px rgba(0,0,0,.45)}
-    .sale-title span{color:#ffb5a4}
-    .sale-game span{color:#ff8ca9;letter-spacing:.12em}\n    .sale-game{font-size:clamp(30px,5vw,64px);font-weight:1000;letter-spacing:.22em;margin-top:30px;color:#fff}
-    .video-shade{position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,rgba(4,6,10,.82),rgba(4,6,10,.22) 78%),linear-gradient(0deg,rgba(4,6,10,.55),transparent 55%)}
-    .sale-content{z-index:2}
-    .hero-sound{z-index:4}
-    @media(max-width:600px){.topbar{height:76px}.hero{height:calc(100svh - 76px);min-height:500px}.sale-tag{padding:13px 15px;font-size:9px}.sale-title{font-size:clamp(54px,13vw,88px)}.sale-game{margin-top:22px}}
-\n  
-    .telegram-link{display:inline-flex;align-items:center;gap:12px;margin-top:34px;padding:16px 24px;background:#229ed9;color:#fff;text-decoration:none;font-size:12px;font-weight:950;letter-spacing:.12em;border:1px solid rgba(255,255,255,.35);box-shadow:0 12px 35px rgba(0,0,0,.28);transition:transform .2s,background .2s}
-    .telegram-link:hover{background:#168ac2;transform:translateY(-3px)}
-    .telegram-icon{font-size:19px;line-height:1}
-    @media(max-width:600px){.telegram-link{margin-top:25px;padding:14px 18px;font-size:10px}}
-
-  
-    .brand{display:inline-flex;align-items:center;gap:10px}
-    .brand-role{display:inline-block;font-size:10px;line-height:1;letter-spacing:.18em;font-weight:900;color:#fff;border:1px solid rgba(255,255,255,.75);padding:7px 9px;margin-left:2px;vertical-align:middle}
-    @media(max-width:600px){.brand-role{font-size:8px;padding:6px 7px;letter-spacing:.12em}}
-
-  
-
-
-
-    .domain-sale{position:static;display:block;margin:15px 0 0;transform:none;color:#fff;font-family:Impact,"Arial Black",sans-serif;font-size:clamp(17px,2.3vw,27px);font-weight:900;letter-spacing:.16em;text-transform:uppercase;background:linear-gradient(90deg,#fff 0%,#fff 35%,#ff8fb8 58%,#ff4f91 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;text-shadow:0 0 16px rgba(255,105,165,.22);filter:drop-shadow(1px 2px 1px rgba(0,0,0,.8))}
-    .domain-sale span{color:inherit}
-    .domain-sale:before{display:none}
-    @media(max-width:600px){.domain-sale{margin-top:12px;font-size:clamp(15px,4vw,21px);letter-spacing:.1em}}
-
-    .main-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:27px 0 0}
-    .main-action{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 20px;border:1px solid rgba(255,255,255,.78);background:rgba(8,10,16,.42);color:#fff;text-decoration:none;font-size:11px;font-weight:950;letter-spacing:.12em;text-transform:uppercase;backdrop-filter:blur(8px);transition:background .18s,border-color .18s,transform .18s}
-    .main-action:hover{background:rgba(255,255,255,.16);border-color:#fff;transform:translateY(-2px)}
-    .main-action-primary{background:#fff;color:#10131b;border-color:#fff}
-    .main-action-primary:hover{background:#e8e8e8;color:#10131b}
-    @media(max-width:600px){.main-actions{gap:8px;margin-top:20px}.main-action{min-height:42px;padding:0 12px;font-size:9px;letter-spacing:.08em}}
-
-  
-    .topbar .nav{display:flex;align-items:center;justify-content:space-between;gap:24px}
-    .topbar .main-actions{display:flex;flex-wrap:nowrap;justify-content:flex-end;gap:8px;margin:0 0 0 auto}
-    .topbar .main-action{min-height:40px;padding:0 15px;font-size:10px;white-space:nowrap}
-    .topbar .main-action-primary{background:#fff;color:#10131b}
-    @media(max-width:760px){.topbar{height:auto;min-height:76px}.topbar .nav{padding-top:12px;padding-bottom:12px;align-items:flex-start;flex-direction:column;gap:12px}.topbar .main-actions{width:100%;justify-content:flex-start;flex-wrap:wrap;margin:0}.topbar .main-action{min-height:36px;padding:0 11px;font-size:9px}}
-
-  
-    /* Навигационные кнопки закреплены справа в верхней панели */
-    .topbar .nav{display:flex;flex-direction:row;align-items:center;justify-content:space-between;gap:20px}
-    .topbar .main-actions{margin-left:auto!important;margin-right:0!important;justify-content:flex-end!important;align-items:center;flex-wrap:nowrap;width:auto}
-    @media(max-width:760px){
-      .topbar .nav{flex-direction:row;align-items:center;flex-wrap:wrap}
-      .topbar .main-actions{width:100%;justify-content:flex-end!important;flex-wrap:wrap}
+    @media(prefers-reduced-motion:reduce){
+      html{scroll-behavior:auto}
+      *,*:before,*:after{animation:none!important;transition:none!important}
+      .reveal{opacity:1;transform:none}
     }
-
-  
-    /* Поднимаем блок кнопок выше в правой части шапки */
-    .topbar .main-actions{transform:translateY(-10px)}
-    @media(max-width:760px){.topbar .main-actions{transform:translateY(-4px)}}
-
-  
-    /* Gold accent for the DONATE navigation button */
-    .topbar .main-action[data-link-needed="donate"]{
-      color:#241807;
-      background:linear-gradient(135deg,#fff0b0 0%,#e4b84f 38%,#b77a19 72%,#f8dc83 100%);
-      border:1px solid #f7df9a;
-      box-shadow:0 0 14px rgba(224,174,65,.34),inset 0 1px 0 rgba(255,255,255,.55);
-      text-shadow:0 1px 0 rgba(255,255,255,.25);
-    }
-    .topbar .main-action[data-link-needed="donate"]:hover{
-      background:linear-gradient(135deg,#fff6cc 0%,#f1cc68 42%,#c88b27 76%,#ffebaa 100%);
-      border-color:#fff0bd;
-      box-shadow:0 0 22px rgba(255,203,83,.55);
-    }
-
-
-    .project-status{margin:10px 0 18px;color:#ffd4c8;font-size:clamp(12px,1.5vw,17px);font-weight:800;letter-spacing:.16em;text-transform:uppercase}
-    .project-info{padding:52px 0 58px;background:#090b12;border-top:1px solid rgba(255,255,255,.12)}
-    .project-info .container{max-width:900px}
-    .project-info h2{margin:0 0 14px;font-size:clamp(22px,3vw,34px);line-height:1.2}
-    .project-info p{color:#c9c6ce;max-width:780px}
-    .project-info a{color:#ff79a9;text-decoration:underline;text-underline-offset:3px}
-    .project-info .fan-disclaimer{font-size:12px;color:#898894;margin-top:22px}
-    h1.domain-sale{display:block;margin:0 0 8px;font-size:clamp(42px,8vw,104px);line-height:.98;font-weight:900;letter-spacing:.025em}
-    @media(max-width:600px){.project-info{padding:36px 0}.project-status{letter-spacing:.08em}}
-
   </style>
 </head>
 <body>
-  <header class="topbar">
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="tg" viewBox="0 0 24 24"><path fill="currentColor" d="M21.94 4.3 18.7 19.6c-.24 1.08-.88 1.35-1.79.84l-4.94-3.64-2.38 2.3c-.26.26-.48.48-.99.48l.35-5.02 9.14-8.26c.4-.35-.09-.55-.62-.2L6.17 13.2 1.3 11.68c-1.06-.33-1.08-1.06.22-1.57L20.55 2.8c.88-.32 1.66.2 1.39 1.5Z"/></symbol>
+  </svg>
+
+  <header class="topbar" id="topbar">
     <div class="container nav">
-      <a class="brand" href="#home" aria-label="LEONIDA RP">LEONIDA <span>RP</span><small class="brand-role">GTA VI ROLE PLAY</small></a>
-      
-      
+      <a class="brand" href="#home" aria-label="LEONIDA RP — на главную">LEONIDA <b>RP</b><small>GTA VI ROLE PLAY</small></a>
+      <nav class="nav-links" id="navLinks" aria-label="Основное меню">
+        <a href="#about">О проекте</a>
+        <a href="#features">Возможности</a>
+        <a href="#roadmap">Запуск</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a class="btn btn-tg" href="https://t.me/leonida_role_play" target="_blank" rel="noopener"><svg><use href="#tg"/></svg>Telegram</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Открыть меню" aria-expanded="false">☰</button>
     </div>
   </header>
 
   <main>
+    <!-- ===== HERO ===== -->
     <section class="hero" id="home">
       <div class="hero-video" aria-hidden="true">
         <iframe id="heroTrailer"
           src="https://www.youtube-nocookie.com/embed/VQRLujxTm3c?autoplay=1&mute=1&controls=0&loop=1&playlist=VQRLujxTm3c&playsinline=1&enablejsapi=1&rel=0&modestbranding=1"
-          title="GTA VI — фоновое видео"
+          title="GTA VI — фоновое видео" tabindex="-1"
           allow="autoplay; encrypted-media; picture-in-picture"
           referrerpolicy="strict-origin-when-cross-origin"></iframe>
       </div>
-      <div class="container hero-content sale-content">
-        <div class="eyebrow">Grand Theft Auto VI</div>
-        
-        <div class="sale-game">GTA VI <span>ROLE PLAY</span></div>
-        <h1 class="hero-title">LEONIDA <span>RP</span></h1>
-        <p class="project-status">GTA VI - ROLE PLAY - MULTIPLEER</p>
-        
-        <a class="telegram-link" href="https://t.me/leonida_role_play" target="_blank" rel="noopener noreferrer">
-          <span class="telegram-icon" aria-hidden="true">➤</span>
-          НАПИСАТИ В TELEGRAM
-        </a>
+      <div class="hero-shade"></div>
+
+      <div class="container hero-content">
+        <span class="status"><i></i>Идёт подготовка к запуску · набор сообщества открыт</span>
+        <p class="eyebrow">Grand Theft Auto VI</p>
+        <h1>Leonida<span class="rp">RP</span><span class="sub">GTA 6 RP сервер на русском</span></h1>
+        <p class="hero-copy">Солнечный Вайс-Сити, болота Эверглейдс и неоновые ночи штата Леонида. Создай персонажа, выбери свой путь и напиши собственную историю — от уличного новичка до хозяина города.</p>
+        <div class="hero-actions">
+          <a class="btn btn-tg" href="https://t.me/leonida_role_play" target="_blank" rel="noopener"><svg><use href="#tg"/></svg>Подписаться в Telegram</a>
+          <a class="btn btn-ghost" href="#about">Узнать больше</a>
+        </div>
       </div>
-      <div class="video-shade"></div>
-      <button class="hero-sound" id="heroSound" type="button" aria-pressed="false">Увімкнути звук</button>
+
+      <button class="hero-sound" id="heroSound" type="button" aria-pressed="false">🔇 Включить звук</button>
+      <a class="scroll-hint" href="#about" aria-label="Прокрутить вниз"></a>
     </section>
 
-    <section class="project-info" aria-labelledby="project-info-title">
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>GTA 6 RP</span><span>Vice City</span><span>Ролевая игра</span><span>Штат Леонида</span><span>Полиция и банды</span><span>Свой бизнес</span><span>Живая экономика</span><span>LEONIDA RP</span>
+        <span>GTA 6 RP</span><span>Vice City</span><span>Ролевая игра</span><span>Штат Леонида</span><span>Полиция и банды</span><span>Свой бизнес</span><span>Живая экономика</span><span>LEONIDA RP</span>
+      </div>
+    </div>
+
+    <!-- ===== О ПРОЕКТЕ ===== -->
+    <section class="section" id="about">
+      <div class="container about-grid">
+        <div class="about-text reveal">
+          <span class="kicker">О проекте</span>
+          <h2 class="title">Твоя история начинается <em>в Леониде</em></h2>
+          <p><strong>LEONIDA RP</strong> — русскоязычный ролевой проект во вселенной GTA 6. Мы строим сервер, где каждый игрок — не просто стрелок с оружием, а живой персонаж со своей биографией, работой, друзьями и врагами.</p>
+          <p>GTA VI вышла <strong>19 ноября 2026 года</strong> на PlayStation 5 и Xbox Series X|S. Пока ПК-версии и инструментов для RP-серверов нет, мы собираем сообщество, пишем правила и лор, готовим команду. <strong>Запуск состоится, как только появится техническая возможность</strong> — и наши подписчики узнают об этом первыми.</p>
+        </div>
+        <div class="stats reveal">
+          <div class="stat"><b>1</b><span>большой открытый мир — штат Леонида</span></div>
+          <div class="stat"><b>RU</b><span>полностью русскоязычное сообщество и поддержка</span></div>
+          <div class="stat"><b>24/7</b><span>живой мир, который не останавливается</span></div>
+          <div class="stat"><b>∞</b><span>сюжетов, которые пишут сами игроки</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ВОЗМОЖНОСТИ ===== -->
+    <section class="section features" id="features">
       <div class="container">
-        <h2 id="project-info-title">LEONIDA RP — український GTA 6 Roleplay сервер</h2>
-        <h3>Твоя історія починається у світі Leonida!</h3>
-        <p>LEONIDA RP — рольовий проєкт, натхненний світом Grand Theft Auto VI. Ми готуємо власний український RP-сервер, де гравці зможуть створювати персонажів, обирати свій шлях і розвивати власну історію у великому відкритому світі.</p>
-        <p><strong>Сервер перебуває на етапі підготовки.</strong> Стеж за новинами проєкту, щоб не пропустити важливі оголошення про розробку та запуск.</p>
-        <p><a href="https://t.me/leonida_role_play" target="_blank" rel="noopener noreferrer">Стежити за новинами LEONIDA RP у Telegram</a></p>
-        <p class="fan-disclaimer">LEONIDA RP — незалежний фанатський проєкт, не пов’язаний із Rockstar Games або Take-Two Interactive. Grand Theft Auto та пов’язані назви є торговельними марками їхніх правовласників. Інформація про запуск і функції сервера публікуватиметься після підтвердження командою проєкту.</p>
+        <div class="reveal">
+          <span class="kicker">Что планируется</span>
+          <h2 class="title">Жизнь, а не <em>просто игра</em></h2>
+          <p class="lead">Мы проектируем сервер вокруг живого отыгрыша. Окончательный список систем опубликуем ближе к запуску.</p>
+        </div>
+        <div class="cards">
+          <article class="card reveal"><div class="ico">🚔</div><h3>Гос. структуры</h3><p>Полиция Вайс-Сити, шериф округа, медики, правительство и суд — служи закону или борись с коррупцией изнутри.</p></article>
+          <article class="card reveal"><div class="ico">💼</div><h3>Бизнес и работа</h3><p>Начни с подработки, накопи на первое дело и открой свой бизнес — автосалон, клуб или собственную компанию.</p></article>
+          <article class="card reveal"><div class="ico">🕶️</div><h3>Криминал</h3><p>Банды, картели и организованные группировки. Территории, сделки и репутация на улицах Леониды.</p></article>
+          <article class="card reveal"><div class="ico">📈</div><h3>Экономика</h3><p>Цены, зарплаты и рынок, которые зависят от действий игроков, а не от случайных цифр.</p></article>
+          <article class="card reveal"><div class="ico">🏝️</div><h3>Недвижимость</h3><p>Квартиры в Вайс-Сити, дома у моря и хижины на болотах — найди место, которое станет домом персонажа.</p></article>
+          <article class="card reveal"><div class="ico">🎙️</div><h3>Живое общение</h3><p>Голосовой чат, ивенты от администрации и сюжетные события, которые меняют жизнь всего сервера.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== МИР ===== -->
+    <section class="section" id="world">
+      <div class="container world">
+        <div class="world-art reveal" aria-hidden="true">
+          <div class="sun"></div><div class="sky"></div><div class="city"></div>
+          <div class="palm p1"></div><div class="palm p2"></div>
+          <div class="label"><small>Штат</small>Leonida</div>
+        </div>
+        <div class="reveal">
+          <span class="kicker">Принципы сервера</span>
+          <h2 class="title">Почему <em>LEONIDA RP</em></h2>
+          <div class="list">
+            <div class="item"><span class="num">01</span><div><h3>Качественный RP</h3><p>Чёткие правила отыгрыша и честная администрация, которая следит за атмосферой.</p></div></div>
+            <div class="item"><span class="num">02</span><div><h3>Сообщество с первого дня</h3><p>Мы собираем игроков заранее — к запуску ты придёшь не один, а с друзьями из Telegram.</p></div></div>
+            <div class="item"><span class="num">03</span><div><h3>Голос игроков</h3><p>Предлагай идеи, голосуй за системы и влияй на то, каким будет сервер.</p></div></div>
+            <div class="item"><span class="num">04</span><div><h3>Открытость</h3><p>Публикуем только проверенную информацию — без пустых обещаний и выдуманных дат.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ДОРОЖНАЯ КАРТА ===== -->
+    <section class="section roadmap" id="roadmap">
+      <div class="container">
+        <div class="reveal">
+          <span class="kicker">Дорожная карта</span>
+          <h2 class="title">Путь <em>к запуску</em></h2>
+          <p class="lead">Сроки каждого этапа зависят от того, когда для GTA VI станет возможна разработка RP-серверов.</p>
+        </div>
+        <div class="steps">
+          <div class="step active reveal"><span class="dot"></span><small>Сейчас</small><h3>Сообщество</h3><p>Запуск сайта и Telegram-канала, сбор игроков и обратной связи.</p></div>
+          <div class="step reveal"><span class="dot"></span><small>Этап 2</small><h3>Подготовка</h3><p>Команда, правила, лор штата Леонида, структура фракций.</p></div>
+          <div class="step reveal"><span class="dot"></span><small>Этап 3</small><h3>Тестирование</h3><p>Закрытый тест для подписчиков, исправление ошибок, баланс экономики.</p></div>
+          <div class="step reveal"><span class="dot"></span><small>Этап 4</small><h3>Запуск</h3><p>Открытие сервера для всех и стартовые ивенты.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section class="section" id="faq">
+      <div class="container faq-wrap">
+        <div class="reveal">
+          <span class="kicker">Вопросы и ответы</span>
+          <h2 class="title">Частые <em>вопросы</em></h2>
+          <p class="lead">Не нашёл ответ? Напиши нам в <a href="https://t.me/leonida_role_play" target="_blank" rel="noopener" style="color:#ff86b2;text-decoration:underline">Telegram</a>.</p>
+        </div>
+        <div class="reveal">
+          <details open><summary>Когда запустится GTA 6 RP сервер LEONIDA RP?</summary><p>GTA 6 вышла 19 ноября 2026 года на PS5 и Xbox Series X|S. Запуск LEONIDA RP состоится, как только для GTA VI появится техническая возможность создавать RP-серверы. Дату объявим в <a href="https://t.me/leonida_role_play" target="_blank" rel="noopener">Telegram-канале</a>.</p></details>
+          <details><summary>LEONIDA RP — официальный сервер Rockstar?</summary><p>Нет. LEONIDA RP — независимый фанатский проект, не связанный с Rockstar Games и Take-Two Interactive.</p></details>
+          <details><summary>На каком языке будет сервер?</summary><p>Сервер ориентирован на русскоязычное сообщество: интерфейс, правила, поддержка и общение — на русском языке.</p></details>
+          <details><summary>Как попасть на сервер одним из первых?</summary><p>Подпишитесь на <a href="https://t.me/leonida_role_play" target="_blank" rel="noopener">t.me/leonida_role_play</a> — там будут анонсы, набор на закрытое тестирование и новости разработки.</p></details>
+          <details><summary>Можно ли присоединиться к команде проекта?</summary><p>Да. Напишите в Telegram, кратко расскажите о себе и о том, чем хотите помочь: администрирование, разработка, лор, модерация или контент.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CTA ===== -->
+    <section class="cta">
+      <div class="container reveal">
+        <span class="kicker" style="color:#fff">Не пропусти запуск</span>
+        <h2 class="title">Займи своё место в&nbsp;Леониде</h2>
+        <p>Новости разработки, набор на тест и дата открытия — всё сначала появляется в нашем Telegram.</p>
+        <a class="btn btn-tg" href="https://t.me/leonida_role_play" target="_blank" rel="noopener"><svg><use href="#tg"/></svg>Перейти в Telegram</a>
+        <span class="cta-handle">@leonida_role_play</span>
       </div>
     </section>
   </main>
 
-  <script>
-    const heroTrailer = document.getElementById('heroTrailer');
-    const heroSound = document.getElementById('heroSound');
-    let soundEnabled = false;
+  <footer>
+    <div class="container">
+      <div class="footer-row">
+        <a class="brand" href="#home">LEONIDA <b>RP</b></a>
+        <nav aria-label="Нижнее меню">
+          <a href="#about">О проекте</a><a href="#features">Возможности</a><a href="#roadmap">Запуск</a><a href="#faq">FAQ</a>
+          <a href="https://t.me/leonida_role_play" target="_blank" rel="noopener">Telegram</a>
+        </nav>
+      </div>
+      <p class="disclaimer">© 2026 LEONIDA RP. Независимый фанатский проект, не связанный с Rockstar Games или Take-Two Interactive и не одобренный ими. Grand Theft Auto, GTA и связанные названия являются товарными знаками их правообладателей. Информация о запуске и функциях сервера публикуется после подтверждения командой проекта.</p>
+    </div>
+  </footer>
 
-    heroSound.addEventListener('click', () => {
-      soundEnabled = !soundEnabled;
-      heroTrailer.contentWindow.postMessage(JSON.stringify({
-        event: 'command',
-        func: soundEnabled ? 'unMute' : 'mute',
-        args: []
-      }), 'https://www.youtube-nocookie.com');
-      heroSound.textContent = soundEnabled ? 'Выключить звук' : 'Увімкнути звук';
-      heroSound.setAttribute('aria-pressed', String(soundEnabled));
+  <script>
+    // шапка при прокрутке
+    const topbar=document.getElementById('topbar');
+    const onScroll=()=>topbar.classList.toggle('scrolled',window.scrollY>40);
+    onScroll();window.addEventListener('scroll',onScroll,{passive:true});
+
+    // мобильное меню
+    const toggle=document.getElementById('menuToggle'),links=document.getElementById('navLinks');
+    toggle.addEventListener('click',()=>{const o=links.classList.toggle('show');toggle.setAttribute('aria-expanded',o);toggle.textContent=o?'✕':'☰';});
+    links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{links.classList.remove('show');toggle.textContent='☰';toggle.setAttribute('aria-expanded','false');}));
+
+    // звук фонового видео
+    const trailer=document.getElementById('heroTrailer'),sound=document.getElementById('heroSound');let on=false;
+    sound.addEventListener('click',()=>{
+      on=!on;
+      trailer.contentWindow.postMessage(JSON.stringify({event:'command',func:on?'unMute':'mute',args:[]}),'https://www.youtube-nocookie.com');
+      if(on)trailer.contentWindow.postMessage(JSON.stringify({event:'command',func:'setVolume',args:[60]}),'https://www.youtube-nocookie.com');
+      sound.textContent=on?'🔊 Выключить звук':'🔇 Включить звук';
+      sound.setAttribute('aria-pressed',String(on));
     });
+
+    // плавное появление блоков
+    const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.12});
+    document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
   </script>
 </body>
 </html>
